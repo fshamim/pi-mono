@@ -81,6 +81,7 @@ export class ProviderKeyInput extends LitElement {
 			const result = await complete(model, context, {
 				apiKey,
 				maxTokens: 200,
+				identity: { attribution: null, userAgent: { custom: "pi (browser)" } },
 			} as any);
 
 			return result.stopReason === "stop";
